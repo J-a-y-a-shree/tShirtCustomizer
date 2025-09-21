@@ -1,0 +1,36 @@
+/* Tab.css */
+
+/* base button */
+.tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* when isFilterTab = true */
+.tab-btn--filter {
+  border-radius: 50%;            /* rounded-full */
+}
+.tab-btn--filter.glassmorphism {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);    /* glassmorphism */
+}
+
+/* when isFilterTab = false */
+.tab-btn--default {
+  border-radius: 4px;            /* rounded-4 */
+}
+
+/* icon when isFilterTab = true */
+.tab-icon--filter {
+  width: 66.666667%;             /* w-2/3 */
+  height: 66.666667%;            /* h-2/3 */
+}
+
+/* icon when isFilterTab = false */
+.tab-icon--default {
+  width: 91.666667%;             /* w-11/12 */
+  height: 91.666667%;            /* h-11/12 */
+  object-fit: contain;           /* object-contain */
+}

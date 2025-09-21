@@ -1,0 +1,42 @@
+// CustomButton.jsx
+import React from 'react'
+import { useSnapshot } from 'valtio';
+
+import state from '../store';
+import { getContrastingColor } from '../config/helpers';
+
+// import the regular CSS
+import './CustomButton.css';
+
+const CustomButton = ({ type, title, customStyles, handleClick }) => {
+  const snap = useSnapshot(state);
+
+  const generateStyle = (type) => {
+    if (type === 'filled') {
+      return {
+        backgroundColor: snap.color,
+        color: getContrastingColor(snap.color),
+      };
+    } else if (type === 'outline') {
+      return {
+        borderWidth: '1px',
+        borderStyle: 'solid',
+        borderColor: snap.color,
+        color: snap.color,
+      };
+    }
+    return {};
+  };
+
+  return (
+    <button
+      className={`custom-button ${customStyles}`}
+      style={generateStyle(type)}
+      onClick={handleClick}
+    >
+      {title}
+    </button>
+  );
+};
+
+export default CustomButton;

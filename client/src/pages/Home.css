@@ -1,0 +1,49 @@
+/* Home.css */
+
+/* Section wrapper */
+.home {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Header logo */
+.home__logo {
+  width: 2rem;           /* w-8 */
+  height: 2rem;          /* h-8 */
+  object-fit: contain;   /* object-contain */
+}
+
+/* Line-break that only shows on xl and up */
+.home__line-break {
+  display: none; 
+}
+@media (min-width: 1280px) {
+  .home__line-break {
+    display: block;      /* xl:block */
+  }
+}
+
+/* Container for buttons/text */
+.home__actions {
+  display: flex;         
+  flex-direction: column; 
+  gap: 1.25rem;          /* gap-5 */
+}
+
+/* Paragraph styling */
+.home__description {
+  max-width: 28rem;      /* max-w-md (28rem) */
+  font-weight: 400;      /* font-normal */
+  font-size: 1rem;       /* text-base */
+  color: #4B5563;        /* text-gray-600 */
+  line-height: 1.5;
+}
+
+/* CTA button overrides */
+.cta-button {
+  width: fit-content;    /* w-fit */
+  padding: 0.625rem 1rem;/* py-2.5 px-4 */
+  font-weight: 700;      /* font-bold */
+  font-size: 0.875rem;   /* text-sm */
+}

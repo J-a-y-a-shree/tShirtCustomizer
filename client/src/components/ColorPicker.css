@@ -1,0 +1,7 @@
+
+
+.colorpicker-container {
+  position: absolute;    /* absolute */
+  left: 100%;            /* left-full */
+  margin-left: 0.75rem;  /* ml-3 (3×0.25rem) */
+}

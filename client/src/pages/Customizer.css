@@ -1,0 +1,52 @@
+/* Positioning */
+.absolute   { position: absolute; }
+.top-0      { top: 0; }
+.left-0     { left: 0; }
+.top-5      { top: 1.25rem; }      /* 5 * 0.25rem */
+.right-5    { right: 1.25rem; }
+.z-10      { z-index: 10; }
+
+/* Flex utilities */
+.flex        { display: flex; }
+.items-center { align-items: center; }
+.min-h-screen { min-height: 100vh; }
+
+/* Editor-tabs sidebar */
+.editortabs-container {
+  width: 4rem;                 /* w-16 */
+  border: 2px solid rgba(255,255,255,0.18);
+  border-radius: 0.5rem;       /* rounded-lg */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 0.25rem;        /* ml-1 */
+  padding: 1rem;               /* py-4 */
+  gap: 1rem;                   /* gap-4 */
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 2px 30px rgba(31,38,135,0.07);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* “Go Back” button utilities */
+.w-fit     { width: fit-content; }
+.px-4      { padding-left: 1rem; padding-right: 1rem; }
+.py-2\.5   { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+.font-bold { font-weight: 700; }
+.text-sm   { font-size: 0.875rem; line-height: 1.25rem; }
+
+/* Filter-tabs footer */
+.filtertabs-container {
+  position: absolute;
+  bottom: 1.25rem;             /* bottom-5 */
+  left: 0;
+  right: 0;
+  z-index: 10;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;                   /* gap-4 */
+}
